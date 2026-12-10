@@ -1,0 +1,1 @@
+"""spotplate_demo package."""
